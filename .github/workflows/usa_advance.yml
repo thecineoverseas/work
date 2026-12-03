@@ -21,8 +21,9 @@ jobs:
       fail-fast: false
       matrix:
         date:
-          - "tomorrow"
+          # - "tomorrow"
           - "2026-12-03"
+          - "2026-12-04"
           - "2026-12-23"
           - "2026-12-24"
     
