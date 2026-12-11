@@ -19,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        date: ["20260924"]
+        date: ["20261217"]
 
     env:
       REPO: thecineoverseas/nepal
